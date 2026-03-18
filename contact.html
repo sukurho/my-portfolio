@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+</head>
+<body>
+    <h1>Contact Us</h1>
+    <form action="#" method="POST">
+        <!-- Name and Email -->
+        <input type="text" name="name" placeholder="Your Name" required><br><br>
+        <input type="email" name="email" placeholder="Your Email" required><br><br>
+
+        <!-- Inquiry Type -->
+        <select name="inquiry" required>
+            <option value="">Select Inquiry Type</option>
+            <option value="general">General</option>
+            <option value="support">Support</option>
+            <option value="feedback">Feedback</option>
+        </select><br><br>
+
+        <!-- Urgency -->
+        <label><input type="radio" name="urgency" value="low" required> Low</label>
+        <label><input type="radio" name="urgency" value="medium"> Medium</label>
+        <label><input type="radio" name="urgency" value="high"> High</label><br><br>
+
+        <!-- Message -->
+        <textarea name="message" placeholder="Your Message" rows="4" required></textarea><br><br>
+
+        <!-- Hidden Anti-Spam -->
+        <input type="hidden" name="website" value="">
+
+        <!-- Submit Button -->
+        <button type="submit">Send</button>
+    </form>
+</body>
+</html>
